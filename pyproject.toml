@@ -7,7 +7,13 @@ authors = [
     { name = "AjayM2004", email = "ajay97908940@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.6",
+    "pymupdf>=2.3",
+    "pypdf>=7.4.2",
+]
 
 [project.scripts]
 rag-basics = "rag_basics:main"
