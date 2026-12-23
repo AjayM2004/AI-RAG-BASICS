@@ -1,0 +1,9 @@
+RAG Basics
+
+Retrieval-Augmented Generation (RAG) supplies an LLM with relevant information retrieved from an external knowledge source.
+
+During data ingestion, documents are loaded, parsed, split into chunks, converted into embeddings and stored in a vector database with their text and metadata.
+
+During retrieval, a user query is embedded and compared with stored vectors. A retriever returns relevant text chunks. The application combines the query, retrieved context and instructions into a prompt for the LLM.
+
+The LLM uses the supplied context to generate an answer. A RAG application can also show source information, such as the document name and page number.
