@@ -1,23 +1,23 @@
 [project]
 name = "rag-basics"
 version = "0.1.0"
-description = "Add your description here"
+description = "AI-Powered RAG Basics Project"
 readme = "README.md"
-authors = [
-    { name = "AjayM2004", email = "ajay97908940@gmail.com" }
-]
 requires-python = ">=3.12"
 dependencies = [
+    "chromadb>=1.5.9",
+    "faiss-cpu>=1.16.1",
     "langchain>=1.7.1",
     "langchain-community>=0.4.2",
     "langchain-core>=1.9.6",
     "pymupdf>=2.3",
     "pypdf>=7.4.2",
+    "sentence-transformers>=6.3.0",
 ]
 
-[project.scripts]
-rag-basics = "rag_basics:main"
-
 [build-system]
-requires = ["uv_build>=0.14.0,<0.15.0"]
-build-backend = "uv_build"
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = []
